@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TINARGEN - Presentación Institucional 2025</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Roboto:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="loading-screen">
+        <div class="loader"></div>
+        <p>Cargando presentación...</p>
+    </div>
+
+    <div id="canvas-container"></div>
+
+    <div id="ui-overlay">
+        <header>
+            <div class="logo">TINARGEN</div>
+            <div class="slide-counter">
+                <span id="current-slide">1</span> / <span id="total-slides">6</span>
+            </div>
+        </header>
+
+        <div id="slide-content">
+            <div class="slide-text" data-slide="0">
+                <h1>TINARGEN</h1>
+                <h2>Soluciones Integrales</h2>
+                <p class="subtitle">Excelencia en Servicios Profesionales</p>
+            </div>
+
+            <div class="slide-text" data-slide="1">
+                <h2>Nuestra Empresa</h2>
+                <p>TINARGEN es una empresa líder en la provisión de soluciones integrales para el sector empresarial, con más de 15 años de experiencia en el mercado.</p>
+                <ul>
+                    <li>Compromiso con la excelencia</li>
+                    <li>Innovación constante</li>
+                    <li>Equipo altamente capacitado</li>
+                </ul>
+            </div>
+
+            <div class="slide-text" data-slide="2">
+                <h2>Nuestros Servicios</h2>
+                <div class="services-grid">
+                    <div class="service-item">
+                        <h3>Consultoría Estratégica</h3>
+                        <p>Asesoramiento especializado para el crecimiento de su negocio</p>
+                    </div>
+                    <div class="service-item">
+                        <h3>Gestión de Proyectos</h3>
+                        <p>Planificación y ejecución eficiente de proyectos complejos</p>
+                    </div>
+                    <div class="service-item">
+                        <h3>Soluciones Tecnológicas</h3>
+                        <p>Implementación de sistemas innovadores y escalables</p>
+                    </div>
+                    <div class="service-item">
+                        <h3>Capacitación Profesional</h3>
+                        <p>Desarrollo de competencias para equipos de alto rendimiento</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="slide-text" data-slide="3">
+                <h2>Nuestros Valores</h2>
+                <div class="values-container">
+                    <div class="value-item">
+                        <h3>Integridad</h3>
+                        <p>Actuamos con transparencia y ética en todas nuestras operaciones</p>
+                    </div>
+                    <div class="value-item">
+                        <h3>Excelencia</h3>
+                        <p>Buscamos la máxima calidad en cada proyecto que emprendemos</p>
+                    </div>
+                    <div class="value-item">
+                        <h3>Innovación</h3>
+                        <p>Adoptamos nuevas tecnologías y metodologías para mejores resultados</p>
+                    </div>
+                    <div class="value-item">
+                        <h3>Compromiso</h3>
+                        <p>Dedicación total al éxito de nuestros clientes y proyectos</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="slide-text" data-slide="4">
+                <h2>Por Qué Elegirnos</h2>
+                <div class="benefits-list">
+                    <div class="benefit-item">
+                        <div class="benefit-number">15+</div>
+                        <p>Años de experiencia en el mercado</p>
+                    </div>
+                    <div class="benefit-item">
+                        <div class="benefit-number">500+</div>
+                        <p>Proyectos exitosos completados</p>
+                    </div>
+                    <div class="benefit-item">
+                        <div class="benefit-number">98%</div>
+                        <p>Satisfacción de nuestros clientes</p>
+                    </div>
+                    <div class="benefit-item">
+                        <div class="benefit-number">24/7</div>
+                        <p>Soporte técnico disponible</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="slide-text" data-slide="5">
+                <h2>Contacto</h2>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <h3>Oficina Central</h3>
+                        <p>Av. Principal 1234<br>Ciudad, País</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>Teléfono</h3>
+                        <p>+54 11 1234-5678</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>Email</h3>
+                        <p>info@tinargen.com</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>Web</h3>
+                        <p>www.tinargen.com</p>
+                    </div>
+                </div>
+                <p class="cta">Contáctenos hoy para una consulta gratuita</p>
+            </div>
+        </div>
+
+        <nav id="navigation">
+            <button id="prev-btn" class="nav-btn">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="15 18 9 12 15 6"></polyline>
+                </svg>
+            </button>
+            <button id="next-btn" class="nav-btn">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <polyline points="9 18 15 12 9 6"></polyline>
+                </svg>
+            </button>
+        </nav>
+
+        <div id="slide-indicators"></div>
+
+        <footer>
+            <p>Use las flechas del teclado o los botones para navegar</p>
+        </footer>
+    </div>
+
+    <script type="module" src="main.js"></script>
+</body>
+</html>
